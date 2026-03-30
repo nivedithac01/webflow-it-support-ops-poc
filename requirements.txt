@@ -1,0 +1,9 @@
+# No external dependencies required — uses only Python standard library.
+# All SaaS API calls are simulated with mock data for demonstration purposes.
+#
+# In production, the following libraries would be added:
+# okta-sdk-python>=2.9.7        # Okta API client
+# google-api-python-client>=2.0 # Google Workspace Admin SDK
+# slack-sdk>=3.0                # Slack Web API
+# requests>=2.31                # HTTP for Jamf Pro API, Zoom API
+# python-dotenv>=1.0            # Environment variable management
